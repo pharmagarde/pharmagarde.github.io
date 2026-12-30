@@ -4,8 +4,8 @@
    sérieux et lisible sur un telephone bas de gamme, pas d'impressionner. */
 
 :root {
-  --vert: #15803D;
-  --vert-fonce: #0F5C2C;
+  --vert: #1F6B43;
+  --vert-fonce: #0F3D27;
   --vert-clair: #E8F3EC;
   --encre: #14201A;
   --encre-douce: #55635B;
@@ -198,3 +198,6 @@ footer.site .baseline { margin-top: 12px; color: var(--encre-douce); font-size: 
 /* Le logo est desormais l'icone de l'application. Le fond vert est deja dans
    le fichier ; l'arrondi des angles vient d'ici, pas de l'image. */
 img.mark { object-fit: contain; }
+
+/* léger reflet sur le vert */
+.btn:not(.fantome):not([aria-disabled="true"]):not(.telecharger .btn) { background-image: linear-gradient(135deg, #2A7D52, #1F6B43 50%, #0F3D27); }
